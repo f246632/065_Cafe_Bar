@@ -1,0 +1,43 @@
+{
+  "name": "Café Bar Central",
+  "tagline": "Urban Coffee Culture Meets Berlin Charm",
+  "description": "Located in the heart of Berlin-Mitte, right next to the iconic Berlin Wall Memorial, Café Bar Central combines quality coffee, fresh vegetarian and vegan cuisine, and a welcoming atmosphere. Our SLAYER STEAM espresso machine ensures every cup is perfection, while our daily-fresh pastries and seasonal lunch specials keep our community coming back.",
+  "contact": {
+    "phone": "+49 30 3404 5984",
+    "email": "mail@cafebar-central.com",
+    "address": {
+      "street": "Brunnenstraße 49",
+      "city": "Berlin",
+      "district": "Mitte",
+      "zip": "10115",
+      "country": "Germany"
+    }
+  },
+  "hours": {
+    "weekdays": "8:00 AM – 6:00 PM",
+    "weekends": "9:00 AM – 6:00 PM"
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/CafeBarCentralBerlin/",
+    "instagram": "https://www.instagram.com/cafebarcentral/",
+    "tripadvisor": "https://www.tripadvisor.com/Restaurant_Review-g187323-d13200439"
+  },
+  "features": [
+    "Premium SLAYER STEAM espresso machine",
+    "Daily fresh-baked pastries and breads",
+    "Vegetarian and vegan cuisine",
+    "Regional and seasonal ingredients",
+    "Large outdoor terrace",
+    "Near Berlin Wall Memorial",
+    "Private events (30-80 persons)",
+    "Catering services available",
+    "U8 and M10 transit accessible"
+  ],
+  "specialties": [
+    "Matcha Lattes",
+    "Walnut Brownies",
+    "Seitan Goulash",
+    "Power Smoothies",
+    "Vegetarian Lasagne"
+  ]
+}

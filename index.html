@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Bar Central - Premium coffee, fresh vegetarian & vegan cuisine in Berlin-Mitte. Located near the Berlin Wall Memorial with outdoor terrace.">
+    <meta name="keywords" content="Café Berlin, Coffee Mitte, Vegetarian Restaurant, Berlin Wall Memorial, Brunnenstraße, Vegan Café">
+    <meta name="author" content="Café Bar Central">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Café Bar Central - Urban Coffee Culture in Berlin-Mitte">
+    <meta property="og:description" content="Quality coffee, fresh vegetarian & vegan cuisine, and welcoming atmosphere near Berlin Wall Memorial">
+    <meta property="og:image" content="images/source/hero-exterior.jpg">
+
+    <!-- Schema.org markup for Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CafeOrCoffeeShop",
+      "name": "Café Bar Central",
+      "image": "images/source/hero-exterior.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Brunnenstraße 49",
+        "addressLocality": "Berlin",
+        "addressRegion": "Mitte",
+        "postalCode": "10115",
+        "addressCountry": "DE"
+      },
+      "telephone": "+49 30 3404 5984",
+      "email": "mail@cafebar-central.com",
+      "servesCuisine": "Vegetarian, Vegan, Coffee",
+      "priceRange": "€€",
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.2",
+        "reviewCount": "396"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      ]
+    }
+    </script>
+
+    <title>Café Bar Central - Urban Coffee Culture in Berlin-Mitte</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <a href="#home" class="nav-logo">Café Bar Central</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#about" class="nav-link">Über Uns</a></li>
+                    <li><a href="#menu" class="nav-link">Speisekarte</a></li>
+                    <li><a href="#gallery" class="nav-link">Galerie</a></li>
+                    <li><a href="#reviews" class="nav-link">Bewertungen</a></li>
+                    <li><a href="#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-image">
+            <img src="images/source/hero-exterior.jpg" alt="Café Bar Central exterior in Berlin-Mitte" loading="eager">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Café Bar Central</h1>
+            <p class="hero-subtitle">Urban Coffee Culture Meets Berlin Charm</p>
+            <p class="hero-description">Premium coffee & fresh vegetarian cuisine in the heart of Mitte</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">Speisekarte</a>
+                <a href="#contact" class="btn btn-secondary">Besuchen Sie Uns</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Über Uns</span>
+                <h2 class="section-title">Welcome to Café Bar Central</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead">Located in the heart of Berlin-Mitte, right next to the iconic Berlin Wall Memorial, Café Bar Central combines quality coffee, fresh vegetarian and vegan cuisine, and a welcoming atmosphere.</p>
+                    <p>Our SLAYER STEAM espresso machine ensures every cup is perfection, while our daily-fresh pastries and seasonal lunch specials keep our community coming back. We believe in using regional and seasonal ingredients to create memorable dining experiences.</p>
+                    <p>Whether you're looking for a morning coffee, a healthy lunch, or a cozy spot to relax with friends, our urban café with its large outdoor terrace provides the perfect setting in one of Berlin's most historic neighborhoods.</p>
+                </div>
+                <div class="about-image">
+                    <img src="images/source/interior-1.jpg" alt="Café Bar Central interior atmosphere" loading="lazy">
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">☕</div>
+                    <h3>Premium Coffee</h3>
+                    <p>SLAYER STEAM espresso machine for perfect extraction</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌱</div>
+                    <h3>Vegetarian & Vegan</h3>
+                    <p>Fresh, healthy options with regional ingredients</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🥐</div>
+                    <h3>Fresh Baked Daily</h3>
+                    <p>Pastries and breads made in-house every morning</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌤️</div>
+                    <h3>Outdoor Terrace</h3>
+                    <p>Large terrace with comfortable seating</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏛️</div>
+                    <h3>Historic Location</h3>
+                    <p>Near Berlin Wall Memorial in Mitte</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎉</div>
+                    <h3>Private Events</h3>
+                    <p>Catering and events for 30-80 persons</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Speisekarte</span>
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-description">Vegetarisch und vegan, sowie regional-saisonal</p>
+            </div>
+
+            <div class="menu-categories">
+                <!-- Coffee & Drinks -->
+                <div class="menu-category">
+                    <h3 class="menu-category-title">Coffee & Drinks</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Espresso</h4>
+                                <span class="price">€3.50</span>
+                            </div>
+                            <p>Prepared on our SLAYER STEAM espresso machine</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Cappuccino</h4>
+                                <span class="price">€4.20</span>
+                            </div>
+                            <p>Rich, creamy espresso with steamed milk</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>Matcha Latte ⭐</h4>
+                                <span class="price">€5.00</span>
+                            </div>
+                            <p>Premium matcha with steamed milk - customer favorite!</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Power Smoothies</h4>
+                                <span class="price">€6.50</span>
+                            </div>
+                            <p>Fresh organic fruits and superfoods</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Organic Juices</h4>
+                                <span class="price">€5.50</span>
+                            </div>
+                            <p>Freshly pressed daily</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakfast -->
+                <div class="menu-category">
+                    <h3 class="menu-category-title">Breakfast</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Fresh Croissants</h4>
+                                <span class="price">€3.80</span>
+                            </div>
+                            <p>Baked daily in-house</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Berliner</h4>
+                                <span class="price">€3.50</span>
+                            </div>
+                            <p>Traditional Berlin pastry</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Fresh Salads</h4>
+                                <span class="price">€9.00</span>
+                            </div>
+                            <p>Seasonal ingredients, vegetarian</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Yogurt Bowl</h4>
+                                <span class="price">€7.50</span>
+                            </div>
+                            <p>With fresh fruits and granola</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lunch Specialties -->
+                <div class="menu-category">
+                    <h3 class="menu-category-title">Lunch Specialties</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Vegetarian Lasagne Bolognese</h4>
+                                <span class="price">€14.80</span>
+                            </div>
+                            <p>Homemade with fresh pasta</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Seitan Paprika Potato Goulash <span class="badge">VEGAN</span></h4>
+                                <span class="price">€10.50</span>
+                            </div>
+                            <p>Hearty vegan dish</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Sabzi Paneer Vegetable Curry</h4>
+                                <span class="price">€14.00</span>
+                            </div>
+                            <p>With basmati rice</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Goat Cheese Salad</h4>
+                                <span class="price">€13.00</span>
+                            </div>
+                            <p>With honey and sesame</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Chili sin Carne <span class="badge">VEGAN</span></h4>
+                                <span class="price">€9.00</span>
+                            </div>
+                            <p>Vegan, hearty and spicy</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Potato Leek Cream Soup</h4>
+                                <span class="price">€8.00</span>
+                            </div>
+                            <p>Daily fresh preparation</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-category">
+                    <h3 class="menu-category-title">Desserts</h3>
+                    <div class="menu-items">
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>Walnut Brownies ⭐</h4>
+                                <span class="price">€4.50</span>
+                            </div>
+                            <p>Rich chocolate brownies - customer favorite!</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Fresh Pastries</h4>
+                                <span class="price">€3.50 - €5.00</span>
+                            </div>
+                            <p>Daily selection of baked goods</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Galerie</span>
+                <h2 class="section-title">Our Atmosphere</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/source/hero-exterior.jpg" alt="Café Bar Central exterior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Exterior</span>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/source/interior-1.jpg" alt="Café Bar Central interior" loading="lazy">
+                    <div class="gallery-overlay">
+                        <span class="gallery-label">Interior</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Bewertungen</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="rating-summary">
+                    <div class="stars">★★★★☆</div>
+                    <p><strong>4.2/5</strong> based on 396 Google reviews</p>
+                </div>
+            </div>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"Super Location in der Bernauer / Ecke Brunnenstr. Perfect spot near the Berlin Wall Memorial with a lovely terrace. The matcha lattes are excellent and the walnut brownies are a must-try!"</p>
+                    <div class="review-author">
+                        <strong>Berlin Foodie</strong>
+                        <span>2024</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★☆</div>
+                    <p class="review-text">"Great coffee prepared on their SLAYER STEAM espresso machine. Very tasty breakfast and lunch options with vegetarian and vegan choices. Friendly, professional service in an exotic, urban atmosphere."</p>
+                    <div class="review-author">
+                        <strong>Café Enthusiast</strong>
+                        <span>2024</span>
+                    </div>
+                </div>
+                <div class="review-card">
+                    <div class="review-stars">★★★★★</div>
+                    <p class="review-text">"The vegetarian lasagne and seitan goulash are amazing! Fresh-baked pastries every day, healthy smoothies, and quality coffee. Perfect place for brunch or lunch in Mitte."</p>
+                    <div class="review-author">
+                        <strong>Local Regular</strong>
+                        <span>2024</span>
+                    </div>
+                </div>
+            </div>
+            <div class="review-cta">
+                <a href="https://www.google.com/maps/search/?api=1&query=Café%20Bar%20Central%20Brunnenstraße%2049%20Berlin" target="_blank" rel="noopener" class="btn btn-outline">Read More Reviews on Google</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location" id="location">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Standort</span>
+                <h2 class="section-title">Visit Us</h2>
+            </div>
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3>📍 Address</h3>
+                        <p>Brunnenstraße 49<br>10115 Berlin-Mitte<br>Deutschland</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🕒 Opening Hours</h3>
+                        <p><strong>Monday - Friday:</strong><br>8:00 AM – 6:00 PM</p>
+                        <p><strong>Saturday - Sunday:</strong><br>9:00 AM – 6:00 PM</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>🚇 Getting Here</h3>
+                        <p><strong>U-Bahn:</strong> U8 at Bernauer Straße<br>
+                        <strong>Tram:</strong> M10 at Bernauer Straße<br>
+                        <strong>Near:</strong> Berlin Wall Memorial</p>
+                    </div>
+                </div>
+                <div class="location-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2427.3161558899626!2d13.395937!3d52.537647!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a851f599ced78d%3A0x9b7bb842ac5f95f9!2sBrunnenstra%C3%9Fe%2049%2C%2010115%20Berlin!5e0!3m2!1sen!2sde!4v1234567890"
+                        width="100%"
+                        height="450"
+                        style="border:0;"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Café Bar Central location map">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Kontakt</span>
+                <h2 class="section-title">Get in Touch</h2>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-method">
+                        <div class="contact-icon">📞</div>
+                        <h3>Phone</h3>
+                        <a href="tel:+493034045984">+49 30 3404 5984</a>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">✉️</div>
+                        <h3>Email</h3>
+                        <a href="mailto:mail@cafebar-central.com">mail@cafebar-central.com</a>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">🌐</div>
+                        <h3>Social Media</h3>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/CafeBarCentralBerlin/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                            <a href="https://www.instagram.com/cafebarcentral/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+                            <a href="https://www.tripadvisor.com/Restaurant_Review-g187323-d13200439" target="_blank" rel="noopener" aria-label="TripAdvisor">TripAdvisor</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <h3>Send us a message</h3>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" name="phone" placeholder="Phone (optional)">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <div id="formMessage" class="form-message"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Café Bar Central</h3>
+                    <p>Urban Coffee Culture in the Heart of Berlin-Mitte</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>Brunnenstraße 49<br>10115 Berlin-Mitte</p>
+                    <p>Phone: <a href="tel:+493034045984">+49 30 3404 5984</a></p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/CafeBarCentralBerlin/" target="_blank" rel="noopener" aria-label="Facebook">Facebook</a>
+                        <a href="https://www.instagram.com/cafebarcentral/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Café Bar Central. All rights reserved. | <a href="https://www.cafebar-central.com" target="_blank" rel="noopener">Official Website</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

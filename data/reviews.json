@@ -1,0 +1,24 @@
+{
+  "google_rating": "4.2/5",
+  "total_reviews": "396",
+  "reviews": [
+    {
+      "author": "Berlin Foodie",
+      "rating": 5,
+      "text": "Super Location in der Bernauer / Ecke Brunnenstr. Perfect spot near the Berlin Wall Memorial with a lovely terrace. The matcha lattes are excellent and the walnut brownies are a must-try!",
+      "date": "2024"
+    },
+    {
+      "author": "Café Enthusiast",
+      "rating": 4,
+      "text": "Great coffee prepared on their SLAYER STEAM espresso machine. Very tasty breakfast and lunch options with vegetarian and vegan choices. Friendly, professional service in an exotic, urban atmosphere.",
+      "date": "2024"
+    },
+    {
+      "author": "Local Regular",
+      "rating": 5,
+      "text": "The vegetarian lasagne and seitan goulash are amazing! Fresh-baked pastries every day, healthy smoothies, and quality coffee. Perfect place for brunch or lunch in Mitte.",
+      "date": "2024"
+    }
+  ]
+}

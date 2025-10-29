@@ -1,0 +1,109 @@
+{
+  "categories": [
+    {
+      "name": "Coffee & Drinks",
+      "items": [
+        {
+          "name": "Espresso",
+          "description": "Prepared on our SLAYER STEAM espresso machine",
+          "price": "€3.50"
+        },
+        {
+          "name": "Cappuccino",
+          "description": "Rich, creamy espresso with steamed milk",
+          "price": "€4.20"
+        },
+        {
+          "name": "Matcha Latte",
+          "description": "Premium matcha with steamed milk - customer favorite!",
+          "price": "€5.00"
+        },
+        {
+          "name": "Power Smoothies",
+          "description": "Fresh organic fruits and superfoods",
+          "price": "€6.50"
+        },
+        {
+          "name": "Organic Juices",
+          "description": "Freshly pressed daily",
+          "price": "€5.50"
+        }
+      ]
+    },
+    {
+      "name": "Breakfast",
+      "items": [
+        {
+          "name": "Fresh Croissants",
+          "description": "Baked daily in-house",
+          "price": "€3.80"
+        },
+        {
+          "name": "Berliner",
+          "description": "Traditional Berlin pastry",
+          "price": "€3.50"
+        },
+        {
+          "name": "Fresh Salads",
+          "description": "Seasonal ingredients, vegetarian",
+          "price": "€9.00"
+        },
+        {
+          "name": "Yogurt Bowl",
+          "description": "With fresh fruits and granola",
+          "price": "€7.50"
+        }
+      ]
+    },
+    {
+      "name": "Lunch Specialties",
+      "items": [
+        {
+          "name": "Vegetarian Lasagne Bolognese",
+          "description": "Homemade with fresh pasta",
+          "price": "€14.80"
+        },
+        {
+          "name": "Seitan Paprika Potato Goulash",
+          "description": "Hearty vegan dish",
+          "price": "€10.50"
+        },
+        {
+          "name": "Sabzi Paneer Vegetable Curry",
+          "description": "With basmati rice",
+          "price": "€14.00"
+        },
+        {
+          "name": "Goat Cheese Salad",
+          "description": "With honey and sesame",
+          "price": "€13.00"
+        },
+        {
+          "name": "Chili sin Carne",
+          "description": "Vegan, hearty and spicy",
+          "price": "€9.00"
+        },
+        {
+          "name": "Potato Leek Cream Soup",
+          "description": "Daily fresh preparation",
+          "price": "€8.00"
+        }
+      ]
+    },
+    {
+      "name": "Desserts",
+      "items": [
+        {
+          "name": "Walnut Brownies",
+          "description": "Rich chocolate brownies - customer favorite!",
+          "price": "€4.50"
+        },
+        {
+          "name": "Fresh Pastries",
+          "description": "Daily selection of baked goods",
+          "price": "€3.50 - €5.00"
+        }
+      ]
+    }
+  ]
+}
